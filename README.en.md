@@ -42,19 +42,21 @@ AI models and agent clients change every few months — Claude Code today, Codex
 
 ---
 
-## 5-Step Local Quickstart
+## How to Get Started Locally (Let Your AI Read the Repo First)
+
+> **Simplest mental model**: You don't need to manually copy or organize files yourself. Download (or clone) this repo, open it in Claude Code / Codex / Cursor / Antigravity / OpenClaw, and **let your local AI read the repo and initialize `MyBrainOS` for you**. You only do 3 things AI cannot do for you: **pick the folder, feed real material, and spend 2 minutes approving candidates**.
 
 <p align="center">
-  <img src="./assets/03-quickstart-guide.png" alt="BrainOS 5-Step Local Quickstart Guide" width="960" />
+  <img src="./assets/03-quickstart-guide.png" alt="BrainOS Human-AI Division & 5 Local AI Prompts Playbook" width="960" />
 </p>
 
-1. **Download & Initialize**: Click `Code → Download ZIP` (or `git clone`), copy `templates/empty-vault/` to a local folder such as `~/Documents/MyBrainOS`, and copy `prompts/` + `templates/card-schema-spec.md` inside for AI reference.
-2. **Connect Any AI Tool**: Open `MyBrainOS` in Claude Code, Codex, Cursor, Antigravity, or OpenClaw and instruct it to read root `AGENTS.md` first (or upload `AGENTS.md`, `01-我是谁.md`, `核心认知`, and `表达指纹` into any web AI project). Optionally open the same folder in **Obsidian**.
-3. **10-Minute Cold Start**: Run the interview prompt in `prompts/03` (for blank-slate users) or drop 3–5 representative writings into `06-原始素材与日志/raw/_投放箱/` and run `04-技能库/style-fingerprint-builder/SKILL.md` to build your voice fingerprint.
-4. **Daily 4-Step Loop**: Drop raw notes into `_投放箱/` → ask AI to clean & propose candidates into `07-索引与自进化引擎/cleaned/` using `prompts/02` and `brain-periodic-clean` → spend 2 minutes approving → commit with `prompts/05` & `prompts/06` G1–G8 checks and weekly health reviews.
-5. **Feed AI Real Context**: Try the side-by-side test using `templates/demo-vault/` before and after mounting BrainOS to see the immediate jump in specificity, attribution, and human tone.
+1. **Prompt ① — Let AI Read & Build Your Vault**: Open the downloaded `brainos` folder in your local AI tool and ask it to read `README.md`, `docs/architecture.md`, and `templates/empty-vault/AGENTS.md`, then copy `templates/empty-vault/`, `prompts/`, and `card-schema-spec.md` into `~/Documents/MyBrainOS` for you.
+2. **Prompt ② — Cold Start + Style Fingerprint**: Switch your AI tool to `MyBrainOS` (optionally open the same folder in Obsidian). Answer 5–6 interview questions (`prompts/03`) and drop 3–5 representative writings into `raw/_投放箱/` so AI builds your `style-fingerprint` via two-round blind testing.
+3. **Prompt ③ — Daily Cleaning + 2-Min Human Approval**: Drop meeting notes, articles, and finished drafts into `raw/_投放箱/`. Ask AI to extract candidates into `cleaned/` using `brain-periodic-clean` & `prompts/02` (never writing directly to formal cards); you spend 2 minutes approving before AI runs G1–G8 checks.
+4. **Prompt ④ — Feed Your Brain When Working**: Ask AI to load your core cognition, style fingerprint, real `cases/`, and verified `🔒` quotes before writing, making decisions, or drafting replies.
+5. **Prompt ⑤ — 3-Min Weekly Health Check**: Ask AI once a week to run `brain-periodic-clean` Section 5 and surface only the top 3 items (pending backlog, cognition gaps, recurring retrieval misses, or unused strong cards).
 
-For the full copy-paste prompt guide and FAQ, see [**docs/QUICKSTART.md**](./docs/QUICKSTART.md).
+For all copy-paste prompts and the lightweight Web AI setup, see [**docs/QUICKSTART.md**](./docs/QUICKSTART.md).
 
 ---
 

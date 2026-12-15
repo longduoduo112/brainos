@@ -47,13 +47,15 @@
 
 ---
 
-## 打开这个仓库后，怎么 5 步在本地用起来？
+## 打开这个仓库后，怎么让本地 AI 一步步替你跑起来？
+
+> **最省事的用法**：不要自己手动研究和搬运几十个文件。把仓库下载到本地（或直接让本地 AI 克隆），用 Claude Code / Codex / Cursor / Antigravity / OpenClaw 打开后，**先让 AI 自己读懂仓库替你搭好 `MyBrainOS` 目录**——你只负责「给真素材 + 每天花 2 分钟拍板」，其余全用下面 5 条本地指令跑。
 
 <p align="center">
-  <img src="./assets/03-quickstart-guide.png" alt="打开 BrainOS 开源仓库后 5 步本地上手全景图" width="960" />
+  <img src="./assets/03-quickstart-guide.png" alt="打开 BrainOS 仓库后人机分工与 5 条本地指令全景图" width="960" />
 </p>
 
-👉 **完整文字版保姆级教程（含直接可复制的 AI 指令与 FAQ）**：[**点击阅读《BrainOS 本地接入与上手操作手册》**](./docs/QUICKSTART.md)
+👉 **完整逐字可复制指令 + 网页版 AI 接法**：[**点击阅读《BrainOS 本地上手操作手册》**](./docs/QUICKSTART.md)
 
 ### 30 秒看懂仓库目录结构
 
