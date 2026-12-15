@@ -42,21 +42,22 @@ AI models and agent clients change every few months — Claude Code today, Codex
 
 ---
 
-## How to Get Started Locally (Let Your AI Read the Repo First)
+## Onboarding, Migration, A/B Evaluation & Multi-AI Setup
 
-> **Simplest mental model**: You don't need to manually copy or organize files yourself. Download (or clone) this repo, open it in Claude Code / Codex / Cursor / Antigravity / OpenClaw, and **let your local AI read the repo and initialize `MyBrainOS` for you**. You only do 3 things AI cannot do for you: **pick the folder, feed real material, and spend 2 minutes approving candidates**.
+> **Core playbook**: Let your local AI read this repo and initialize `MyBrainOS` for you. Whether you are starting fresh or already have an **existing Obsidian/Evernote vault, personal writings, or custom Skills**, follow a safe progressive path: **audit existing assets read-only → start with a small batch → run a 3-question A/B test against your old setup → scale up → wire all AI tools & spin up your own local Web console**.
 
 <p align="center">
-  <img src="./assets/03-quickstart-guide.png" alt="BrainOS Human-AI Division & 5 Local AI Prompts Playbook" width="960" />
+  <img src="./assets/03-quickstart-guide.png" alt="BrainOS Onboarding, Migration, A/B Testing & Multi-AI Playbook" width="960" />
 </p>
 
-1. **Prompt ① — Let AI Read & Build Your Vault**: Open the downloaded `brainos` folder in your local AI tool and ask it to read `README.md`, `docs/architecture.md`, and `templates/empty-vault/AGENTS.md`, then copy `templates/empty-vault/`, `prompts/`, and `card-schema-spec.md` into `~/Documents/MyBrainOS` for you.
-2. **Prompt ② — Cold Start + Style Fingerprint**: Switch your AI tool to `MyBrainOS` (optionally open the same folder in Obsidian). Answer 5–6 interview questions (`prompts/03`) and drop 3–5 representative writings into `raw/_投放箱/` so AI builds your `style-fingerprint` via two-round blind testing.
-3. **Prompt ③ — Daily Cleaning + 2-Min Human Approval**: Drop meeting notes, articles, and finished drafts into `raw/_投放箱/`. Ask AI to extract candidates into `cleaned/` using `brain-periodic-clean` & `prompts/02` (never writing directly to formal cards); you spend 2 minutes approving before AI runs G1–G8 checks.
-4. **Prompt ④ — Feed Your Brain When Working**: Ask AI to load your core cognition, style fingerprint, real `cases/`, and verified `🔒` quotes before writing, making decisions, or drafting replies.
-5. **Prompt ⑤ — 3-Min Weekly Health Check**: Ask AI once a week to run `brain-periodic-clean` Section 5 and surface only the top 3 items (pending backlog, cognition gaps, recurring retrieval misses, or unused strong cards).
+- **Existing Assets (No Destructive Overwrites)**:
+  - *Existing Vaults*: Keep your old vault read-only; create a clean `MyBrainOS` alongside it and ask AI for a read-only audit first.
+  - *Style Fingerprint from Existing Docs*: Pick only **3–8 best human-written pieces** (never unedited AI drafts) and run `style-fingerprint-builder` two-round blind testing.
+  - *Existing Skills*: Merge overlapping organizing/anti-AI-flavor rules into BrainOS base skills, and keep domain/workflow skills inside `04-技能库/` with a 2-line header pointing to `AGENTS.md`.
+- **3-Stage Progressive Ingestion + 5-Point A/B Check**: Feed a minimal starter batch on Day 1 (profile + 3–5 writings + 5–10 recent key notes), run a blind 3-question A/B test (writing / decision / Q&A) scored on 5 criteria before migrating years of history.
+- **Wire All AI Tools + Optional 5-Min Local Dashboard**: Point global user rules across Claude Code / Codex / Cursor / Antigravity / OpenClaw to `~/Documents/MyBrainOS/AGENTS.md`, or feed `docs/web-console-spec.md` to your coding AI to build your own local `127.0.0.1:8787` dashboard outside the vault.
 
-For all copy-paste prompts and the lightweight Web AI setup, see [**docs/QUICKSTART.md**](./docs/QUICKSTART.md).
+For every copy-paste prompt (read-only audit, skill migration, 5-point A/B scorecard, global rules, and local console prompt), see [**docs/QUICKSTART.md**](./docs/QUICKSTART.md).
 
 ---
 
