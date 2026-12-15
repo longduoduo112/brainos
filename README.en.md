@@ -57,7 +57,21 @@ AI models and agent clients change every few months — Claude Code today, Codex
 - **3-Stage Progressive Ingestion + 5-Point A/B Check**: Feed a minimal starter batch on Day 1 (profile + 3–5 writings + 5–10 recent key notes), run a blind 3-question A/B test (writing / decision / Q&A) scored on 5 criteria before migrating years of history.
 - **Wire All AI Tools + Optional 5-Min Local Dashboard**: Point global user rules across Claude Code / Codex / Cursor / Antigravity / OpenClaw to `~/Documents/MyBrainOS/AGENTS.md`, or feed `docs/web-console-spec.md` to your coding AI to build your own local `127.0.0.1:8787` dashboard outside the vault.
 
-For every copy-paste prompt (read-only audit, skill migration, 5-point A/B scorecard, global rules, and local console prompt), see [**docs/QUICKSTART.md**](./docs/QUICKSTART.md).
+For every copy-paste prompt (export guide, read-only audit, 3 cold-start scripts, blind A/B judge prompt & quantitative scorecard, 6-tool global config paths, and local console prompt), see [**docs/QUICKSTART.md**](./docs/QUICKSTART.md).
+
+---
+
+## Reference Local Web Console UI (Rendered on Fictitious `demo-vault`)
+
+> Rendered on the included desensitized `templates/demo-vault/`. You can ask your local coding AI to build a similar local-only console right now using [`docs/web-console-spec.md`](./docs/web-console-spec.md), or seamlessly attach the upcoming official BrainOS companion binary to your existing Markdown folder later.
+
+| System Overview (KPIs · G1–G8 Gate · 4-Step Flow) | Approval Inbox (2-Min Human-in-the-Loop Review) |
+| :---: | :---: |
+| <img src="./assets/04-console-overview.png" alt="BrainOS Reference Console Overview" width="460" /> | <img src="./assets/05-console-inbox.png" alt="BrainOS Reference Console Inbox" width="460" /> |
+
+<p align="center">
+  <img src="./assets/06-console-library.png" alt="BrainOS Reference Console Knowledge Library" width="920" />
+</p>
 
 ---
 

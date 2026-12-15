@@ -55,7 +55,22 @@
   <img src="./assets/03-quickstart-guide.png" alt="BrainOS 本地上手、存量迁移、AB测试与全端接入全景图" width="960" />
 </p>
 
-👉 **完整逐字可复制指令（含老库只读体检、旧 Skill 嫁接、5 维 A/B 评估表、跨项目全局接入与一键自建前端看板指令）**：[**点击阅读《BrainOS 本地上手、迁移与全端接入操作手册》**](./docs/QUICKSTART.md)
+👉 **完整逐字可复制指令（含 5 大工具导出速查、老库只读体检、冷启动三套对话、A/B 盲评裁判提示词与量化指标表、6 大 AI 全局接入路径与一键自建看板指令）**：[**点击阅读《BrainOS 本地上手、迁移与全端接入操作手册》**](./docs/QUICKSTART.md)
+
+---
+
+## 图形化前端看板参考界面（基于 `demo-vault` 实景预览）
+
+> 下面 3 张截图基于仓库自带的虚构沙盒库 `templates/demo-vault/`（虚构主理人“林深”，已 100% 脱敏）渲染。你现在就可以用仓库里的 [`docs/web-console-spec.md`](./docs/web-console-spec.md) 让本地编程 AI 5 分钟给自己搭出同款本地面板（详见[手册第八节](./docs/QUICKSTART.md#八参考图形化界面截图--5-分钟给自己搭一个专属本地前端看板)），也可以等待后续 BrainOS 官方自动化程序发布后直接无缝接管你的本地 Markdown 目录。
+
+| 系统总览（KPI 统计 · G1–G8 门禁自检 · 4 步知识流动） | 待确认收件箱（AI 切卡停在这里 · 2 分钟点选拍板） |
+| :---: | :---: |
+| <img src="./assets/04-console-overview.png" alt="BrainOS 暖纸书房参考界面：系统总览" width="460" /> | <img src="./assets/05-console-inbox.png" alt="BrainOS 暖纸书房参考界面：待确认收件箱" width="460" /> |
+
+<p align="center">
+  <img src="./assets/06-console-library.png" alt="BrainOS 暖纸书房参考界面：知识卡片库与智能备料" width="920" />
+  <br><sub>知识卡片库与智能备料：按类型 / 归属 / 可信度 / 说话人筛选，一键检索与抽屉阅读</sub>
+</p>
 
 ### 30 秒看懂仓库目录结构
 
