@@ -1,0 +1,18 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local runtime / cache / temp
+.brain/
+.brainos/
+.tmp/
+*.log
+
+# Private credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+*密码*

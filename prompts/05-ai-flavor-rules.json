@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "description": "第二大脑跨模型去 AI 味三级词表、工序前缀与句式频次硬校验配置",
+  "whitelist": {
+    "business_common": [
+      "赋能", "抓手", "颗粒度", "场域", "心智跃迁", "底层逻辑",
+      "闭环", "撬动", "链路", "生态位", "复盘", "沉淀", "拆解", "操盘"
+    ],
+    "domain_terms": [
+      "PMF", "MVP", "ROI", "LTV", "UE", "AARRR",
+      "获客成本", "替换成本", "体验增量", "双边市场",
+      "网络效应", "边际成本", "交易摩擦", "SOP",
+      "Agent", "Prompt", "Context", "RAG", "MCP", "OPC", "OPT"
+    ]
+  },
+  "blacklist": {
+    "manufactured_metaphors": [
+      "咬合", "咬住", "咬业务", "拴住", "拴回", "拴出处", "病灶", "织网", "织链", "织出",
+      "分桶", "三个桶", "成本桶", "温度带", "端出来", "端给你", "端上来",
+      "塌成", "只塌了", "糊成", "崩成", "钉死", "焊死", "硬阻断", "脊椎", "命门", "拧一下", "待拧",
+      "富矿", "矿场", "喂养", "弹药库", "Wiki门面", "Wiki 门面", "死重", "调用上移"
+    ],
+    "flashy_verbs": [
+      "搭台", "铺开", "打穿", "砸中", "硬货", "钉子句", "立场落锤", "抛第一个口子"
+    ],
+    "fake_companion_phrases": [
+      "我先接住", "对个焦", "跟他对个焦", "由系统替你扛", "精心为你配一套", "陪你这一程"
+    ],
+    "filler_transitions_and_fake_slang": [
+      "值得注意的是", "这坐实了", "真正的信号在于", "总而言之", "综上所述", "毫无疑问",
+      "说句实在", "说句硬货", "咱们说句", "哎对了", "撂话"
+    ],
+    "process_shells_and_disclaimers": [
+      "来自妙记 summary", "来自妙记summary", "这是AI重排", "这是 AI 重排", "AI边界推演", "局限｜AI",
+      "普通Wiki框架卡｜", "候选状态", "待确认框架", "先作为知识库候选",
+      "不能证明一定有效", "不代表普遍适用", "仅供参考，不构成", "以上仅为个人样本"
+    ],
+    "over_colloquialized_terms": [
+      "俞军的产品价值问法"
+    ]
+  },
+  "title_forbidden_prefix_regex": "^(方法|案例|判断|框架|概念|应答|价值观|人物卡|数据|刀法|改稿样本|同源对照\\d*|金句|故事|观点)\\s*[-|｜：:]",
+  "title_forbidden_suffix_regex": "(-核心洞察|-核心金句|source)$",
+  "pattern_frequency_limits": {
+    "not_a_but_b_regex": "(不是[^。！？\\n]{1,35}而是|与其说[^。！？\\n]{1,35}不如说)",
+    "max_occurrences_per_card": 1,
+    "skip_locked_quotes": true
+  },
+  "net_char_minimums": {
+    "frameworks": 220,
+    "concepts": 220,
+    "cases": 180,
+    "questions": 160,
+    "values": 140,
+    "expressions": 60
+  }
+}
