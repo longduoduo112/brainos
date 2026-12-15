@@ -6,7 +6,7 @@
 
 **Keep your memory, judgment, real cases, and writing voice on your own hard drive — feed any AI tool without ever starting from scratch.**
 
-[中文 README](./README.md) · [15-Min Quickstart (CN)](./docs/QUICKSTART.md) · [Architecture](#-architecture--self-evolution-loop) · [Roadmap](#-roadmap)
+[中文 README](./README.md) · [📘 PDF Playbook (CN)](./docs/BrainOS-本地上手操作手册.pdf) · [Web Quickstart (CN)](./docs/QUICKSTART.md) · [Architecture](#-architecture--self-evolution-loop) · [Roadmap](#-roadmap)
 
 </div>
 
@@ -44,34 +44,34 @@ AI models and agent clients change every few months — Claude Code today, Codex
 
 ## Onboarding, Migration, A/B Evaluation & Multi-AI Setup
 
-> **Core playbook**: Let your local AI read this repo and initialize `MyBrainOS` for you. Whether you are starting fresh or already have an **existing Obsidian/Evernote vault, personal writings, or custom Skills**, follow a safe progressive path: **audit existing assets read-only → start with a small batch → run a 3-question A/B test against your old setup → scale up → wire all AI tools & spin up your own local Web console**.
+> **Core playbook**: Let your local AI read this repo and initialize `MyBrainOS` for you. Whether you are starting fresh or already have an **existing Obsidian/Evernote vault, personal writings, or custom Skills**, follow a safe progressive path: **audit existing assets read-only → start with a small batch → run a 3-question A/B test against your old setup → scale up → wire all AI tools**.
 
-<p align="center">
-  <img src="./assets/03-quickstart-guide.png" alt="BrainOS Onboarding, Migration, A/B Testing & Multi-AI Playbook" width="960" />
-</p>
+- **📘 Full Illustrated PDF Manual (8 pages, selectable prompts, CN)**: [**docs/BrainOS-本地上手操作手册.pdf**](./docs/BrainOS-本地上手操作手册.pdf)
+- **📄 Online Markdown Manual (CN)**: [**docs/QUICKSTART.md**](./docs/QUICKSTART.md)
 
-- **Existing Assets (No Destructive Overwrites)**:
-  - *Existing Vaults*: Keep your old vault read-only; create a clean `MyBrainOS` alongside it and ask AI for a read-only audit first.
-  - *Style Fingerprint from Existing Docs*: Pick only **3–8 best human-written pieces** (never unedited AI drafts) and run `style-fingerprint-builder` two-round blind testing.
-  - *Existing Skills*: Merge overlapping organizing/anti-AI-flavor rules into BrainOS base skills, and keep domain/workflow skills inside `04-技能库/` with a 2-line header pointing to `AGENTS.md`.
-- **3-Stage Progressive Ingestion + 5-Point A/B Check**: Feed a minimal starter batch on Day 1 (profile + 3–5 writings + 5–10 recent key notes), run a blind 3-question A/B test (writing / decision / Q&A) scored on 5 criteria before migrating years of history.
-- **Wire All AI Tools + Optional 5-Min Local Dashboard**: Point global user rules across Claude Code / Codex / Cursor / Antigravity / OpenClaw to `~/Documents/MyBrainOS/AGENTS.md`, or feed `docs/web-console-spec.md` to your coding AI to build your own local `127.0.0.1:8787` dashboard outside the vault.
+### 5-Step Summary
+1. **Auto-Initialize (2 min)**: Download this repo and ask your local AI (Claude Code / Codex / Cursor / Antigravity / OpenClaw) to read `AGENTS.md` and copy `templates/empty-vault/` into `~/Documents/MyBrainOS`.
+2. **Existing Assets & Cold Start (10 min)**: Keep old vaults read-only for an AI audit first; merge overlapping organizing/anti-AI-flavor skills and keep domain skills in `04-技能库/`; build your profile, core cognition, and two-round blind-tested Style Fingerprint from **3–8 best human-written pieces** (or a 3-round interview).
+3. **Small-Batch Verification & 6-Metric A/B Test (15 min)**: Feed a starter batch on Day 1, then run a 3-question A/B test (writing / decision / Q&A + out-of-scope boundary) scored on 6 quantitative metrics before migrating years of history.
+4. **Steady Maintenance Loop**: Drop raw notes into `_投放箱/` and run the 3 daily prompts (clean → 2-min human approval → retrieve / weekly 3-min health check).
+5. **Wire All AI Tools**: Add the 3-line global route into Claude Code / Codex / Cursor / Antigravity / Windsurf / OpenClaw so every project shares one local brain.
 
-For every copy-paste prompt (export guide, read-only audit, 3 cold-start scripts, blind A/B judge prompt & quantitative scorecard, 6-tool global config paths, and local console prompt), see [**docs/QUICKSTART.md**](./docs/QUICKSTART.md).
+<details>
+<summary><strong>Optional: Preview Reference Local Web Console UI (Rendered on Fictitious <code>demo-vault</code>)</strong></summary>
 
----
+<br>
 
-## Reference Local Web Console UI (Rendered on Fictitious `demo-vault`)
-
-> Rendered on the included desensitized `templates/demo-vault/`. You can ask your local coding AI to build a similar local-only console right now using [`docs/web-console-spec.md`](./docs/web-console-spec.md), or seamlessly attach the upcoming official BrainOS companion binary to your existing Markdown folder later.
+> Pure Markdown + Obsidian already covers 100% of core capabilities. If you prefer a visual dashboard, feed [`docs/web-console-spec.md`](./docs/web-console-spec.md) to your local coding AI to build a `127.0.0.1:8787` console in 5 minutes (screenshots below are rendered on the desensitized fictitious `templates/demo-vault/`):
 
 | System Overview (KPIs · G1–G8 Gate · 4-Step Flow) | Approval Inbox (2-Min Human-in-the-Loop Review) |
 | :---: | :---: |
 | <img src="./assets/04-console-overview.png" alt="BrainOS Reference Console Overview" width="460" /> | <img src="./assets/05-console-inbox.png" alt="BrainOS Reference Console Inbox" width="460" /> |
 
 <p align="center">
-  <img src="./assets/06-console-library.png" alt="BrainOS Reference Console Knowledge Library" width="920" />
+  <img src="./assets/06-console-library.png" alt="BrainOS Reference Console Knowledge Library" width="900" />
 </p>
+
+</details>
 
 ---
 
@@ -81,7 +81,7 @@ For every copy-paste prompt (export guide, read-only audit, 3 cold-start scripts
 - `templates/demo-vault/`: Complete sandbox vault with 6 sample card types + 1 intentionally AI-flavored bad card for testing
 - `templates/card-schema-spec.md`: 10-type slice routing & 6-card frontmatter schema specification
 - `prompts/`: Full production prompt suite (01 cross-AI protocol, 02 ingestion & compilation, 03 life timeline & style fingerprint, 04 companion & pre-review guard, 05 anti-AI-flavor rules + JSON, 06 periodic maintenance & G1–G8 gate specs)
-- `docs/`: `QUICKSTART.md`, `architecture.md`, and forward-looking specs (`mcp-rest-contract.md`, `web-console-spec.md`)
+- `docs/`: `BrainOS-本地上手操作手册.pdf` (8-page illustrated PDF), `QUICKSTART.md`, `architecture.md`, and forward-looking specs (`mcp-rest-contract.md`, `web-console-spec.md`)
 
 *(Note: Application-layer business workflows and vertical skills are intentionally kept outside this neutral base repository and can be plugged into `04-技能库/` as needed.)*
 
@@ -89,7 +89,7 @@ For every copy-paste prompt (export guide, read-only audit, 3 cold-start scripts
 
 ## Roadmap
 
-- [x] **Open-Source Base (Current)**: 7-space Markdown vault skeleton, sandbox demo vault, cross-AI protocol hub, full prompt suite, style fingerprint builder, anti-AI-flavor lexicon, periodic cleaning & G1–G8 gate specs, visual + written quickstart manual
+- [x] **Open-Source Base (Current)**: 7-space Markdown vault skeleton, sandbox demo vault, cross-AI protocol hub, full prompt suite, style fingerprint builder, anti-AI-flavor lexicon, periodic cleaning & G1–G8 gate specs, 8-page PDF + online quickstart manual
 - [ ] **Local Companion Kernel (In Separate Development)**: Zero-dependency single-binary CLI + stdio MCP Server + one-click host connector + local Warm-Paper / Dark-Gold Web Console (100% compatible with existing BrainOS folders)
 - [ ] **Connectors & Ecosystem**: Desktop installers, existing-note health scanner & importer, community base extensions
 
@@ -101,7 +101,7 @@ Initiated and maintained by **Youcan Huang (黄有璨)** and **AI + Super OPC/OP
 
 | Connect via WeCom (Enterprise WeChat) | Links |
 | :---: | :---: |
-| <img src="./assets/wechat-laohuang-qr.png" width="220" alt="Youcan Huang WeCom QR Code" /> | **Official Website**: [ip.lhbl.com.cn/alliance](https://ip.lhbl.com.cn/alliance/)<br><br>**Quickstart Manual**: [docs/QUICKSTART.md](./docs/QUICKSTART.md)<br><br>**Issues & Feedback**: [GitHub Issues](../../issues) |
+| <img src="./assets/wechat-laohuang-qr.png" width="220" alt="Youcan Huang WeCom QR Code" /> | **Official Website**: [ip.lhbl.com.cn/alliance](https://ip.lhbl.com.cn/alliance/)<br><br>**PDF Playbook (CN)**: [docs/BrainOS-本地上手操作手册.pdf](./docs/BrainOS-本地上手操作手册.pdf)<br><br>**Web Manual (CN)**: [docs/QUICKSTART.md](./docs/QUICKSTART.md)<br><br>**Issues & Feedback**: [GitHub Issues](../../issues) |
 
 ---
 

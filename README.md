@@ -6,7 +6,7 @@
 
 **把你的记忆、判断、案例与表达风格留在自己硬盘里，喂给任何 AI 工具，换工具不失忆。**
 
-[English](./README.en.md) · [15 分钟上手手册](./docs/QUICKSTART.md) · [核心架构](#-系统架构与运转闭环) · [裸模型实测对比](#-裸模型-vs-挂载-brainos-同题实测对比) · [路线图](#-开源路线图roadmap)
+[English](./README.en.md) · [📘 下载 PDF 操作手册](./docs/BrainOS-本地上手操作手册.pdf) · [网页版操作手册](./docs/QUICKSTART.md) · [核心架构](#-系统架构与运转闭环) · [裸模型实测对比](#-裸模型-vs-挂载-brainos-同题实测对比) · [路线图](#-开源路线图roadmap)
 
 </div>
 
@@ -47,30 +47,40 @@
 
 ---
 
-## 打开这个仓库后：冷启动、存量迁移、A/B 对照测试与全端接入
+## 快速上手：下载完整 PDF 操作手册，15 分钟本地跑通
 
-> **最省事的用法**：不要自己手动搬运几十个文件。把仓库下到本地后直接让本地 AI 读库自动建好 `MyBrainOS`。无论你是**从零开始**，还是电脑里本来就有 **Obsidian/印象笔记老库、个人文档、旧 Skill**，都可以按「**先喂一小批 → 跑 3 题 A/B 对照测试验证比老库好用 → 再分批全量迁移 → 接通所有 AI 并 5 分钟自建本地看板**」平滑跑通。
+> **先记住一句话：不要自己手动搬运几十个文件。** 把仓库下到本地后，直接让你的本地 AI（Claude Code / Codex / Cursor / Antigravity / OpenClaw 等）读懂仓库替你建好个人大脑 `MyBrainOS`，你只负责「选目录 + 分批喂真素材 + 每天 2 分钟拍板确认」。
 
-<p align="center">
-  <img src="./assets/03-quickstart-guide.png" alt="BrainOS 本地上手、存量迁移、AB测试与全端接入全景图" width="960" />
-</p>
+| 📖 推荐入口 | 说明 | 直达链接 |
+|---|---|---|
+| **📘 完整版 PDF 操作手册（8 页精装图文）** | **强烈推荐**：含全部逐字可复制指令、5 大工具导出速查、老库/旧 Skill 迁移、冷启动对话、A/B 盲评与 6 维量化指标、全端 AI 接入与参考界面截图，适合直接保存阅读或微信转发 | [**点击打开 / 下载《BrainOS 本地上手操作手册.pdf》**](./docs/BrainOS-本地上手操作手册.pdf) |
+| **📄 在线网页版操作手册（Markdown）** | 与 PDF 同源内容，适合在 GitHub 网页内直接浏览与一键点代码块复制 | [**在线阅读 `docs/QUICKSTART.md`**](./docs/QUICKSTART.md) |
 
-👉 **完整逐字可复制指令（含 5 大工具导出速查、老库只读体检、冷启动三套对话、A/B 盲评裁判提示词与量化指标表、6 大 AI 全局接入路径与一键自建看板指令）**：[**点击阅读《BrainOS 本地上手、迁移与全端接入操作手册》**](./docs/QUICKSTART.md)
+### 5 步极简上手路线（逐字指令均在上方手册中）
 
----
+1. **自动建库（2 分钟）**：下载仓库，让本地 AI 通读 `README.md` 与 `AGENTS.md`，自动把 `templates/empty-vault/` 复制初始化为你的 `~/Documents/MyBrainOS`（Obsidian 同步打开随时人眼翻看）。
+2. **存量体检与冷启动（10 分钟）**：已有 Obsidian/印象笔记/Notion 老库或旧 Skill 的，先让 AI **只读体检**不改原文件；挑 **3–8 篇纯手写代表作**（或走 3 轮 6 问零文档访谈），建好自我档案、核心认知与两轮盲测《个人语言+表达风格指纹》。
+3. **先小批验证，跑 A/B 对照测试（15 分钟）**：第 1 天先喂极简起步包，用 3 道真题（写作 / 决策 / 对外答疑+超纲边界）对比「老库或裸问」与「BrainOS 新库」，通过 **6 维量化指标**验收后再分批迁移多年历史资料。
+4. **日常稳态循环**：平时素材随手扔进 `_投放箱/`，按手册 3 条核心指令做「清洗 → 2 分钟拍板入库 → 干活调用 → 每周 3 分钟体检」。
+5. **全局接入电脑里所有 AI**：把 3 行全局路由配进 Claude Code / Codex / Cursor / Antigravity / Windsurf / OpenClaw（手册附一键探测写入指令），跨项目共用同一颗大脑。
 
-## 图形化前端看板参考界面（基于 `demo-vault` 实景预览）
+<details>
+<summary><strong>可选进阶：查看参考图形化前端界面截图（基于脱敏 <code>demo-vault</code>，5 分钟可让 AI 自建本地看板）</strong></summary>
 
-> 下面 3 张截图基于仓库自带的虚构沙盒库 `templates/demo-vault/`（虚构主理人“林深”，已 100% 脱敏）渲染。你现在就可以用仓库里的 [`docs/web-console-spec.md`](./docs/web-console-spec.md) 让本地编程 AI 5 分钟给自己搭出同款本地面板（详见[手册第八节](./docs/QUICKSTART.md#八参考图形化界面截图--5-分钟给自己搭一个专属本地前端看板)），也可以等待后续 BrainOS 官方自动化程序发布后直接无缝接管你的本地 Markdown 目录。
+<br>
 
-| 系统总览（KPI 统计 · G1–G8 门禁自检 · 4 步知识流动） | 待确认收件箱（AI 切卡停在这里 · 2 分钟点选拍板） |
+> 只用纯 Markdown + Obsidian 即可跑通全部能力。如果你更习惯图形化仪表盘（看统计、点选审卡、多维筛选检索），仓库已附完整规范 [`docs/web-console-spec.md`](./docs/web-console-spec.md)——下面 3 张是基于虚构沙盒库 `templates/demo-vault/`（虚构主理人“林深”，已 100% 脱敏）渲染的参考效果，详见 PDF 手册第 8 页或 [在线手册第八节](./docs/QUICKSTART.md#八参考图形化界面截图--5-分钟给自己搭一个专属本地前端看板)：
+
+| 系统总览（KPI 统计 · G1–G8 门禁 · 4 步知识流动） | 待确认收件箱（AI 切卡停在这里 · 2 分钟点选拍板） |
 | :---: | :---: |
 | <img src="./assets/04-console-overview.png" alt="BrainOS 暖纸书房参考界面：系统总览" width="460" /> | <img src="./assets/05-console-inbox.png" alt="BrainOS 暖纸书房参考界面：待确认收件箱" width="460" /> |
 
 <p align="center">
-  <img src="./assets/06-console-library.png" alt="BrainOS 暖纸书房参考界面：知识卡片库与智能备料" width="920" />
+  <img src="./assets/06-console-library.png" alt="BrainOS 暖纸书房参考界面：知识卡片库与智能备料" width="900" />
   <br><sub>知识卡片库与智能备料：按类型 / 归属 / 可信度 / 说话人筛选，一键检索与抽屉阅读</sub>
 </p>
+
+</details>
 
 ### 30 秒看懂仓库目录结构
 
@@ -79,10 +89,11 @@ brainos/
 ├── README.md                          # 本说明页（中文）
 ├── README.en.md                       # English README
 ├── docs/
-│   ├── QUICKSTART.md                  # 👉 用户本地接入与上手操作手册（零代码 15 分钟跑通）
+│   ├── BrainOS-本地上手操作手册.pdf     # 👉 8 页精装图文 PDF 操作手册（可下载转发与复制指令）
+│   ├── QUICKSTART.md                  # 👉 在线网页版上手、迁移与全端接入操作手册
 │   ├── architecture.md                # 系统整体架构与核心设计原则
 │   ├── mcp-rest-contract.md           # 后续程序化内核标准 MCP / REST 接口契约参考
-│   └── web-console-spec.md            # 后续本地 Web 控制台（暖纸/黑金双皮肤）设计规范参考
+│   └── web-console-spec.md            # 可选本地 Web 控制台（暖纸/黑金双皮肤）设计规范参考
 ├── prompts/                           # 协议中枢与全量提示词/规则全集
 │   ├── 01-顶层总纲与外部工作区桥接协议原文.md
 │   ├── 02-采集清洗与知识编译提示词全集.md
@@ -104,7 +115,7 @@ brainos/
 │   │   ├── 06-原始素材与日志/          # 只进不改原件区（含统一 _投放箱）+ 每日日志模板
 │   │   └── 07-索引与自进化引擎/        # 待确认队列 cleaned/ + 七份可读索引模板
 │   └── demo-vault/                    # 👉 现成沙盒样板间（含 6 类标准示范卡 + 1 张反面测试卡）
-└── assets/                            # 架构图、运转闭环图、5 步上手全景图与联系二维码
+└── assets/                            # 架构图、运转闭环图、可选参考界面截图与联系二维码
 ```
 
 > **开源边界说明**：本仓库专注提供中立、干净、可复用的**第二大脑底层基座**（素材层 + 七大空间目录底座 + 协议中枢 + 风格指纹与全量提示词 + 定期采集/清洗/体检维护规范）。具体行业与业务场景的上层**应用层工作流**（如小红书图文生产、短视频剪辑、知识地图、商业诊断等）不内置在本基座仓中，你可以通过 `04-技能库/` 自由扩展沉淀自己的业务 Skill。
@@ -136,7 +147,7 @@ brainos/
 
 ## 开源路线图（Roadmap）
 
-- [x] **基座正式开源（当前版本）**：完整七大空间空库、沙盒 Demo 样板间、跨 AI 协议中枢、全量采集/清洗/冷启动/风格指纹/预审提示词、双面去 AI 味词表、G1–G8 门禁与定期体检维护规范、零代码《本地上手操作手册》与一图看懂流程图
+- [x] **基座正式开源（当前版本）**：完整七大空间空库、沙盒 Demo 样板间、跨 AI 协议中枢、全量采集/清洗/冷启动/风格指纹/预审提示词、双面去 AI 味词表、G1–G8 门禁与定期体检维护规范、8 页图文《本地上手操作手册》PDF 与在线指南
 - [ ] **自动化程序内核公测（独立研发中）**：零依赖单二进制命令行程序 + 标准 MCP Server + 一键探测接入本机主流 AI 工具（Claude Code / Codex / Cursor / Antigravity / OpenCode 等）+ 本地暖纸/夜间 Web 控制台（100% 兼容当前纯 Markdown 目录）
 - [ ] **进阶连接器与生态共建**：macOS / Windows 一键安装包、飞书/印象笔记等存量资料体检导入向导、社区通用基座规范与插件生态
 
@@ -159,7 +170,7 @@ brainos/
 
 | 微信扫码添加黄有璨企业微信 | 官方主页与开源反馈 |
 | :---: | :---: |
-| <img src="./assets/wechat-laohuang-qr.png" width="220" alt="黄有璨企业微信二维码" /> | **官方网站**：[ip.lhbl.com.cn/alliance](https://ip.lhbl.com.cn/alliance/)<br><br>**新手上手**：[15 分钟本地接入操作手册](./docs/QUICKSTART.md)<br><br>**问题反馈**：[GitHub Issues](../../issues)<br><br>**参与共建**：欢迎提交 Pull Request 改进基座规则与模板 |
+| <img src="./assets/wechat-laohuang-qr.png" width="220" alt="黄有璨企业微信二维码" /> | **官方网站**：[ip.lhbl.com.cn/alliance](https://ip.lhbl.com.cn/alliance/)<br><br>**完整 PDF 手册**：[下载 8 页图文操作手册](./docs/BrainOS-本地上手操作手册.pdf)<br><br>**在线网页手册**：[docs/QUICKSTART.md](./docs/QUICKSTART.md)<br><br>**问题反馈与共建**：[GitHub Issues](../../issues) / 欢迎提 PR |
 
 ---
 
