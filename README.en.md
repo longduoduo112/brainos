@@ -50,7 +50,7 @@ AI models and agent clients change every few months — Claude Code today, Codex
 - **📄 Online Markdown Manual (CN)**: [**docs/QUICKSTART.md**](./docs/QUICKSTART.md)
 
 ### 5-Step Summary
-1. **Auto-Initialize (2 min)**: Download this repo and ask your local AI (Claude Code / Codex / Cursor / Antigravity / OpenClaw) to read `AGENTS.md` and copy `templates/empty-vault/` into `~/Documents/MyBrainOS`.
+1. **Auto-Initialize (2 min)**: Download this repo and ask your local AI (Claude Code / Codex / Cursor / Antigravity / OpenClaw) to read [`templates/empty-vault/AGENTS.md`](./templates/empty-vault/AGENTS.md) and copy `templates/empty-vault/` into `~/Documents/MyBrainOS`.
 2. **Existing Assets & Cold Start (10 min)**: Keep old vaults read-only for an AI audit first; merge overlapping organizing/anti-AI-flavor skills and keep domain skills in `04-技能库/`; build your profile, core cognition, and two-round blind-tested Style Fingerprint from **3–8 best human-written pieces** (or a 3-round interview).
 3. **Small-Batch Verification & 6-Metric A/B Test (15 min)**: Feed a starter batch on Day 1, then run a 3-question A/B test (writing / decision / Q&A + out-of-scope boundary) scored on 6 quantitative metrics before migrating years of history.
 4. **Steady Maintenance Loop**: Drop raw notes into `_投放箱/` and run the 3 daily prompts (clean → 2-min human approval → retrieve / weekly 3-min health check).
@@ -107,4 +107,4 @@ Initiated and maintained by **Youcan Huang (黄有璨)** and **AI + Super OPC/OP
 
 ## License
 
-Licensed under the **Apache License 2.0**. All your data stays 100% on your own local drive.
+Licensed under the **Apache License 2.0**. BrainOS stores the original Markdown files locally by default. If you connect a cloud model, relevant excerpts read by your AI tool may be sent to the model provider as context. Start with the demo vault or a redacted copy. For a fully offline workflow, use tools and models that run entirely on your device.
